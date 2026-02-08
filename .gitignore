@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+.python-version
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and Results (Avoid committing large benchmark data)
+*.log
+results/
+error_analysis.csv
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+
+# Agent Specific (Sensitive Info)
+.agent/
+brain/
+implementation_plan.md
+task.md
